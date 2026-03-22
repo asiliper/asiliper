@@ -1,0 +1,8 @@
+node_modules/
+waitlist.json
+.env
+.env.local
+.claude/
+*.log
+.DS_Store
+Thumbs.db
